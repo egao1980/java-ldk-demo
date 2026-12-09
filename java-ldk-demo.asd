@@ -1,7 +1,7 @@
 (defsystem "java-ldk-demo"
   :version "0.1.0"
   :description "Call Apache Commons Lang from SBCL through java-backend-openldk."
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("java-backend-openldk"
                "crypto-backend-ironclad"
